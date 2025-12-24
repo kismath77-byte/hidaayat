@@ -1,0 +1,10 @@
+{
+  "@@locale": "es",
+  "helloWorld": "¡Hola Mundo!",
+  "changeLanguage": "Cambiar Idioma",
+  "selectLanguage": "Seleccionar Idioma",
+  "languageEnglish": "Inglés",
+  "languageSpanish": "Español",
+  "languageFrench": "Francés",
+  "defaultGreeting": "¡Bienvenido a mi aplicación!"
+}

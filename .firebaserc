@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "hidaayat": "hidaayat",
+    "default": "hidaayat"
+  },
+  "targets": {
+    "hidaayat": {
+      "hosting": {
+        "hidaayat": [
+          "hidaayat"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560741760938",
+    "project_id": "hidaayat",
+    "storage_bucket": "hidaayat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560741760938:android:ab168049568da423b9f5d3",
+        "android_client_info": {
+          "package_name": "com.example.hidaayat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4ee6BAuer4hF066n9D1QXcJWg-r9u-5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,41 @@
+{
+  "root": true,
+  "env": {
+    "es6": true,
+    "node": true
+  },
+  "extends": [
+    "eslint:recommended"
+  ],
+  "parserOptions": {
+    // 🎯 FIX 1: Set a modern ECMAScript version (2020 or 2021) to support 'async/await'
+    "ecmaVersion": 2020 
+  },
+  "rules": {
+    // Basic Rule adjustments
+    "quotes": ["error", "double"],
+    
+    // 🎯 FIX 2: Relax the line length limit (from 80 to 120 or disable it if necessary)
+    "max-len": ["error", { 
+        "code": 120, // Allows up to 120 characters per line
+        "ignoreUrls": true,
+        "ignoreTrailingComments": true,
+        "ignoreComments": true
+    }],
+
+    // Firebase Functions recommendations
+    "indent": ["error", 2],
+    "no-restricted-globals": ["error", "name", "length"],
+    "prefer-arrow-callback": "error",
+    "require-jsdoc": [
+      "off", // Turn off JSDoc requirement for simplicity
+      {
+        "require": {
+          "FunctionDeclaration": true,
+          "MethodDefinition": true,
+          "ClassDeclaration": true
+        }
+      }
+    ]
+  }
+}

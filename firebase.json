@@ -1,0 +1,123 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hidaayat",
+          "appId": "1:560741760938:android:ab168049568da423b9f5d3",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "hidaayat",
+          "appId": "1:560741760938:ios:0cb55674fa75a9dab9f5d3",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "hidaayat",
+          "appId": "1:560741760938:ios:0cb55674fa75a9dab9f5d3",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hidaayat",
+          "configurations": {
+            "android": "1:560741760938:android:ab168049568da423b9f5d3",
+            "ios": "1:560741760938:ios:0cb55674fa75a9dab9f5d3",
+            "macos": "1:560741760938:ios:0cb55674fa75a9dab9f5d3",
+            "web": "1:560741760938:web:9b9d3caf4933fe13b9f5d3",
+            "windows": "1:560741760938:web:7ddf454e712c88a4b9f5d3"
+          }
+        }
+      }
+    }
+  },
+  "hosting": [
+    {
+      "target": "hidaayat",
+      "public": "build/web",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        },
+        {
+          "source": "/createMpgsSession",
+          "function": "createMpgsSession"
+        }
+      ],
+      "headers": [
+        {
+          "source": "/createMpgsSession",
+          "headers": [
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "POST, OPTIONS"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": [
+    {
+      "codebase": "create_mpgs_session",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ],
+      "rewrites": [
+        {
+          "source": "/createMpgsSession",
+          "function": "createMpgsSession"
+        }
+      ],
+      "source": "create_mpgs_session"
+    },
+    {
+      "source": "email_services",
+      "codebase": "email_services",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
